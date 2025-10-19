@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Library Login</title>
+  <link rel="stylesheet" href="Styles/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <!-- Background -->
+  <div class="background"></div>
+  <div class="overlay"></div>
+
+  <!-- Login Container -->
+  <div class="container mx-auto flex justify-center items-center min-h-screen">
+    <div class="glass-card p-8 w-full max-w-md rounded-2xl shadow-2xl">
+      <h1 class="text-3xl font-bold text-center text-white mb-6 drop-shadow-lg">📚 Welcome to the Library</h1>
+      
+      <form id="loginForm" class="space-y-4">
+        <!-- Username -->
+        <div>
+          <label for="username" class="block text-sm font-medium text-gray-200 mb-1">Username</label>
+          <input type="text" id="username" name="username"
+            class="w-full border border-transparent rounded-lg p-2 bg-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400"/>
+        </div>
+
+        <!-- Password -->
+        <div class="relative">
+          <label for="password" class="block text-sm font-medium text-gray-200 mb-1">Password</label>
+          <input type="password" id="password" name="password"
+            class="w-full border border-transparent rounded-lg p-2 bg-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400 pr-10"/>
+          <button type="button" id="togglePassword" class="absolute right-2 top-8 text-gray-300 hover:text-white text-lg">
+            👁️
+          </button>
+        </div>
+
+        <!-- Role -->
+        <div>
+          <label for="role" class="block text-sm font-medium text-gray-200 mb-1">Role</label>
+          <select id="role" name="role"
+            class="w-full border border-transparent rounded-lg p-2 bg-white/20 text-white focus:outline-none focus:ring-2 focus:ring-blue-400">
+            <option value="student" class="text-black">Student</option>
+            <option value="teacher" class="text-black">Teacher</option>
+            <option value="librarian" class="text-black">Librarian</option>
+          </select>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-col space-y-3 mt-4">
+          <button type="submit"
+            class="bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition duration-300 shadow-md hover:shadow-lg">
+            Login
+          </button>
+          <button type="button" id="guestButton"
+            class="bg-white/30 text-white py-2 rounded-lg hover:bg-white/50 transition duration-300 shadow-md hover:shadow-lg">
+            Continue as Guest
+          </button>
+        </div>
+      </form>
+
+      <p id="message" class="text-center text-sm mt-4 text-green-400"></p>
+    </div>
+  </div>
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* Reset and font */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Background image */
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url('../images/photograph.jpg') center center/cover no-repeat;
+  z-index: -2;
+}
+
+/* Dark overlay to make content readable */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: -1;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Placeholder color */
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Eye button styling */
+#togglePassword {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0;
+  outline: none;
+}
+
+#togglePassword:focus {
+  outline: none;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
